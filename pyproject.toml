@@ -1,0 +1,22 @@
+[project]
+name = "fhir-validate-files"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alexander Essenwanger", email = "alexander.essenwanger@gematik.de" },
+]
+requires-python = ">=3.15"
+dependencies = [
+    "fhir-tools-core",
+]
+
+[project.scripts]
+fvf = "fhir_validate_files.cli:cli"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+fhir-tools-core = { path = "../fhir-tools-core", editable = true }
